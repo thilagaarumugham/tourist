@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Kodaikanal Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="koda-main">
+
+    <header class="main-header">
+      <div class="nav-wrapper">
+
+        <div class="logo-box">
+          <img src="home1.jpg" class="logo-img">
+        </div>
+
+        <nav class="nav-menu">
+          <a href="index.html">Home</a>
+          <a href="packages.html">Packages</a>
+          <a href="accommodation.html">Accommodation</a>
+          <a href="transport.html">Transport</a>
+          <a href="contactus.html">Contact Us</a>
+        </nav>
+
+        <div class="nav-icons">
+          <span class="icon-circle">🔔</span>
+          <span class="icon-circle">🎧</span>
+          <div class="profile-box">
+            <img src="home2.jpg" class="profile-img">
+            <div>
+              <strong>Mike.R</strong><br>
+              <small>Mike@gmail.com</small>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="full-search-wrap">
+        <div class="full-search-box">
+          <input type="text" class="search-input" placeholder="Search">
+          <button class="search-btn">🔍</button>
+        </div>
+      </div>
+    </header>
+
+
+    <style>
+      .travel-transport {
+        width: 100%;
+        padding: 60px 80px;
+        background: #fff;
+      }
+
+      .travel-steps {
+        display: flex;
+        align-items: center;
+        background: #19a83d;
+        padding: 30px 50px;
+        border-radius: 12px;
+        color: #fff;
+        justify-content: space-between;
+      }
+
+      .travel-step {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .travel-step-circle {
+        width: 48px;
+        height: 48px;
+        background: #fff;
+        color: #19a83d;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        font-size: 20px;
+      }
+
+      .travel-step-circle.done {
+        background: #fff;
+      }
+
+      .travel-step-circle.active {
+        background: #b9f3a1;
+      }
+
+      .travel-line {
+        flex: 1;
+        height: 6px;
+        background: #b9f3a1;
+        border-radius: 10px;
+        margin: 0 12px;
+      }
+
+      .travel-title {
+        margin: 60px 0 40px;
+        font-size: 34px;
+        text-align: center;
+      }
+
+      .travel-type-box {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        border: 1px solid #ddd;
+        border-radius: 12px;
+        overflow: hidden;
+      }
+
+      .travel-type-card {
+        padding: 70px;
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        cursor: pointer;
+      }
+
+      .travel-type-card.active {
+        background: #cff4b3;
+      }
+
+      .travel-icon {
+        width: 90px;
+        height: 90px;
+        border-radius: 22px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .travel-icon.green {
+        background: #22c55e;
+      }
+
+      .travel-icon.orange {
+        background: #ff7a00;
+      }
+
+      .travel-icon img {
+        width: 45px;
+      }
+
+      .travel-buttons {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 60px;
+      }
+
+      .travel-back {
+        padding: 18px 100px;
+        border-radius: 20px;
+        border: 2px solid #222;
+        background: #fff;
+        font-size: 20px;
+      }
+
+      .travel-continue {
+        padding: 18px 90px;
+        border-radius: 12px;
+        background: #19a83d;
+        border: none;
+        color: #fff;
+        font-size: 20px;
+      }
+    </style>
+
+
+    <section class="travel-transport">
+
+
+      <div class="travel-steps">
+
+        <div class="travel-step active">
+          <div class="travel-step-circle done">✔</div>
+          <p>Transport Type</p>
+        </div>
+
+        <div class="travel-line"></div>
+
+        <div class="travel-step">
+          <div class="travel-step-circle">2</div>
+          <p>Route</p>
+        </div>
+
+        <div class="travel-line"></div>
+
+        <div class="travel-step">
+          <div class="travel-step-circle active">3</div>
+          <p>Date & Time</p>
+        </div>
+
+        <div class="travel-line"></div>
+
+        <div class="travel-step">
+          <div class="travel-step-circle">4</div>
+          <p>Passenger Info</p>
+        </div>
+
+        <div class="travel-line"></div>
+
+        <div class="travel-step">
+          <div class="travel-step-circle">5</div>
+          <p>Confirmation</p>
+        </div>
+
+      </div>
+
+
+      <h2 class="travel-title">Select Transport Type</h2>
+
+      <div class="travel-type-box">
+
+        <div class="travel-type-card">
+          <div class="travel-icon green">
+            <img src="trans1.jpg">
+          </div>
+          <h3>Train</h3>
+        </div>
+
+        <div class="travel-type-card active">
+          <div class="travel-icon orange">
+            <img src="trans2.jpg">
+          </div>
+          <h3>Bus</h3>
+        </div>
+
+      </div>
+
+
+      <div class="travel-buttons">
+        <button class="travel-back">Back</button>
+        <button class="travel-continue">Continue</button>
+      </div>
+
+    </section>
+
+
+    <footer class="site-footer">
+
+      <div class="footer-container">
+
+        <div class="footer-logo">
+          <img src="home1.jpg">
+        </div>
+
+        <div class="footer-col">
+          <h3>About Us</h3>
+          <p>Who We Are</p>
+          <p>Our Mission</p>
+          <p>How It Works</p>
+          <p>Success</p>
+          <p>Vacations</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <p>Browse</p>
+          <p>Packages</p>
+          <p>Transport</p>
+          <p>Accommodation</p>
+          <p>Help</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <p>Kodaikanal</p>
+          <p>Caves</p>
+          <p>Boatings</p>
+          <p>Family</p>
+          <p>Cottages</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact & Social</h3>
+          <p>123 Saik Street, Kodaikanal, TN</p>
+          <p>+91-7867980-688</p>
+          <p>Kodai@Kodaicottages.com</p>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 Kodaikanal vacation. All rights reserved.</p>
+        <p>Terms & Conditions | Privacy Policy</p>
+      </div>
+
+    </footer>
+</body>
+
+</html>
